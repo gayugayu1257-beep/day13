@@ -1,0 +1,23 @@
+[
+  {
+    "city": "Chennai",
+    "country": "IN",
+    "weather": { "description": "clear sky" },
+    "main": { "temp": 32, "humidity": 60 },
+    "wind": { "speed": 3.5 }
+  },
+  {
+    "city": "Bangalore",
+    "country": "IN",
+    "weather": { "description": "few clouds" },
+    "main": { "temp": 28, "humidity": 65 },
+    "wind": { "speed": 4.1 }
+  },
+  {
+    "city": "Mumbai",
+    "country": "IN",
+    "weather": { "description": "light rain" },
+    "main": { "temp": 30, "humidity": 70 },
+    "wind": { "speed": 5.2 }
+  }
+]
